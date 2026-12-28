@@ -1,0 +1,11 @@
+{
+	"husk": {"name": "Husk", "sheet": "husk", "health": 120, "stance": 130, "firm": 150, "walk": 2.1, "sees": 7.0, "gap": 34,
+		"blows": [
+			{"move": "chop", "wind": 38, "hit": 6, "rest": 40, "reach": 2.3, "half": 32, "damage": 26, "step": 0.6},
+			{"move": "sweep", "wind": 32, "hit": 6, "rest": 34, "reach": 2.0, "half": 75, "damage": 19, "step": 0.3}
+		]},
+	"slime": {"name": "Slime", "sheet": "slime", "health": 46, "stance": 70, "firm": 120, "walk": 2.6, "sees": 6.0, "gap": 40,
+		"blows": [
+			{"move": "bump", "wind": 28, "hit": 8, "rest": 30, "reach": 1.1, "half": 60, "damage": 12, "step": 1.3}
+		]}
+}

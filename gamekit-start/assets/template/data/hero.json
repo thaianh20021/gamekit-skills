@@ -1,0 +1,10 @@
+{
+	"health": 100, "walk": 3.0, "run": 5.2,
+	"dodge": {"steps": 24, "safe": 15, "speed": 8.5},
+	"hurt": 16, "chain": 26,
+	"blows": [
+		{"move": "blow1", "wind": 9, "hit": 5, "rest": 15, "reach": 1.9, "half": 65, "damage": 10, "stance": 14, "step": 0.35, "side": 1},
+		{"move": "blow2", "wind": 8, "hit": 5, "rest": 15, "reach": 1.9, "half": 65, "damage": 11, "stance": 14, "step": 0.35, "side": -1},
+		{"move": "blow3", "wind": 14, "hit": 6, "rest": 24, "reach": 2.2, "half": 40, "damage": 20, "stance": 30, "step": 0.7, "side": 1}
+	]
+}
