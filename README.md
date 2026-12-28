@@ -239,4 +239,6 @@ Not tested yet:
 
 ## License
 
-No license has been chosen yet for the code and documents. Games made with Godot must include Godot's MIT notice; the template has it in `LICENSES.txt`, and `ship.sh` packs it with the game.
+[MIT](LICENSE). You may use, change and share it, also commercially, as long as the copyright notice stays with it.
+
+Games made with Godot must include Godot's MIT notice; the template has it in `LICENSES.txt`, and `ship.sh` packs it with the game.

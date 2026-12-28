@@ -241,4 +241,6 @@ Chưa thử:
 
 ## Giấy phép
 
-Repo chưa chọn giấy phép cho phần code và tài liệu. Game làm bằng Godot phải kèm thông báo MIT của Godot, khung mẫu có sẵn trong `LICENSES.txt` và `ship.sh` tự đóng gói theo.
+[MIT](LICENSE). Bạn được dùng, sửa và chia sẻ, kể cả để bán, miễn là giữ lại dòng bản quyền.
+
+Game làm bằng Godot phải kèm thông báo MIT của Godot, khung mẫu có sẵn trong `LICENSES.txt` và `ship.sh` tự đóng gói theo.
