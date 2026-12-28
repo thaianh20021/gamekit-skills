@@ -1,6 +1,6 @@
 # Working with the owner of the game
 
-The owner plays, likes, dislikes and decides. They may write three words with typing errors, at night, with a screenshot. Everything here was learned the hard way.
+The owner plays, likes, dislikes and decides. Their messages are often short, sometimes only a screenshot. Everything here was learned the hard way.
 
 ## Reading what they write
 | They write | It usually means | Do |
